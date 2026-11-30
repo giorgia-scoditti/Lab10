@@ -61,7 +61,7 @@ class View:
             )
         )
 
-        self.page.scroll = "adaptive"
+        self.page.scroll = None
         self.page.update()
 
     def cambia_tema(self, e):
